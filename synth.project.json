@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "orbital-rocket-body",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/orbital-rocket-body",
+  "entry_source": "source/orbital-rocket-body.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

@@ -1,0 +1,43 @@
+# Spent upper-stage rocket body
+# Protecting the moral and material interests of the author (UDHR Article 27(2) / ICESCR Article 15(1)(c)).
+
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix made: <urn:qualia:made:> .
+@prefix q42:  <urn:qualia:ontology:> .
+@prefix ocs:  <https://webizen.au/ontology/ocs#> .
+@prefix design: <urn:qualia:design:orbital-rocket-body:> .
+@prefix part: <urn:qualia:design:orbital-rocket-body:part:> .
+
+design:rev1 a made:Artefact , made:Spacecraft , dcat:Dataset ;
+    rdfs:label "Spent upper-stage rocket body"@en ;
+    dct:title "Spent upper-stage rocket body"@en ;
+    dct:identifier <urn:qualia:design:orbital-rocket-body:rev1> , <did:q42:design:orbital_rocket_body> ;
+    odrl:hasPolicy "PermissiveCommons" ;
+    q42:inalienableMoralRights "true"^^xsd:boolean ;
+    q42:embodimentFormat "holographic-10d-v2" ;
+    q42:fiction "true"^^xsd:boolean ;
+    made:lengthM "8.300"^^xsd:decimal ;
+    made:widthM "3.400"^^xsd:decimal ;
+    made:heightM "3.400"^^xsd:decimal ;
+    ocs:homeFrame <did:q42:cosmos:earth> ;
+    ocs:homeUsri "urn:omni:v1:physical:observable:standard:earth:wgs84" ;
+    ocs:scaleRegime "PlanetaryWgs84" ;
+    made:hasComponent part:barrel, part:nozzle, part:scar .
+part:barrel a made:RocketBody , made:Component ;
+    rdfs:label "Stage barrel"@en ;
+    made:jointKind "fixed" .
+
+part:nozzle a made:EngineBell , made:Component ;
+    rdfs:label "Engine bell"@en ;
+    made:jointKind "fixed" .
+
+part:scar a made:DebrisScar , made:Component ;
+    rdfs:label "Impact scar"@en ;
+    made:jointKind "fixed" .
+
+
