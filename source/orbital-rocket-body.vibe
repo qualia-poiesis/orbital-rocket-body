@@ -30,36 +30,36 @@ let bsdf = capability.invoke("hypermedia.surface.compile_bsdf_graph", {
 let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     mesh: frame_mesh, source_10d: unwrapped.container_10d, tangents: mikkt.tangents, bsdf_graph: bsdf.bsdf_json,
     colour_map: surface_pbr_set.colour, normal_map: surface_pbr_set.normal, orm_map: surface_pbr_set.orm,
-    albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body", topology: true, spatial_index: true
+    albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/orbital-rocket-body", topology: true, spatial_index: true
 });
 
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
     joints: [
-        { iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_structural_datum", swing_twist_rad: [0.05, 0.05, -0.05, 0.05], solver_regime: 0, bone_length_m: 1.19, segment_mass_kg: 2667.9, epistemic_tier: 1, confidence_q8: 250 },
-        { iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_primary_mechanism", parent: 0, swing_twist_rad: [0.65, 0.65, -1.57, 1.57], solver_regime: 1, bone_length_m: 1.02, segment_mass_kg: 1111.62, epistemic_tier: 1, confidence_q8: 245 },
-        { iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_service_port_or_socket", parent: 0, swing_twist_rad: [0.25, 0.25, -0.52, 0.52], solver_regime: 1, bone_length_m: 2.075, segment_mass_kg: 666.98, epistemic_tier: 1, confidence_q8: 245 }
+        { iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_structural_datum", swing_twist_rad: [0.05, 0.05, -0.05, 0.05], solver_regime: 0, bone_length_m: 1.19, segment_mass_kg: 2667.9, epistemic_tier: 1, confidence_q8: 250 },
+        { iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_primary_mechanism", parent: 0, swing_twist_rad: [0.65, 0.65, -1.57, 1.57], solver_regime: 1, bone_length_m: 1.02, segment_mass_kg: 1111.62, epistemic_tier: 1, confidence_q8: 245 },
+        { iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_service_port_or_socket", parent: 0, swing_twist_rad: [0.25, 0.25, -0.52, 0.52], solver_regime: 1, bone_length_m: 2.075, segment_mass_kg: 666.98, epistemic_tier: 1, confidence_q8: 245 }
     ]
 });
 let rig_binds = [
-    { iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_structural_datum", world_position_m: [0.0, 0.0, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_primary_mechanism", world_position_m: [0.0, 1.87, 1.826], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_service_port_or_socket", world_position_m: [0.748, 1.02, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+    { iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_structural_datum", world_position_m: [0.0, 0.0, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_primary_mechanism", world_position_m: [0.0, 1.87, 1.826], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_service_port_or_socket", world_position_m: [0.748, 1.02, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
 ];
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 11.205, actor_group_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_structural_datum", context_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body"
+    falloff_m: 11.205, actor_group_iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_structural_datum", context_iri: "https://ns.civics.au/entities/orbital-rocket-body"
 });
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     source: skl2.container_10d, rig: skl2.rig, binds: rig_binds, method: "envelope",
-    falloff_m: 11.205, actor_group_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_structural_datum", context_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body",
+    falloff_m: 11.205, actor_group_iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_structural_datum", context_iri: "https://ns.civics.au/entities/orbital-rocket-body",
     morph_targets: [
         {
-            iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#morph_operational_deployment",
+            iri: "https://ns.civics.au/entities/orbital-rocket-body#morph_operational_deployment",
             deltas: [{ vertex: 0, position_m: [0.0, 0.068, 0.08] }, { vertex: 1, position_m: [0.0, 0.051, 0.0] }]
         },
         {
-            iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#morph_thermal_and_service_load",
+            iri: "https://ns.civics.au/entities/orbital-rocket-body#morph_thermal_and_service_load",
             deltas: [{ vertex: 2, position_m: [0.0, -0.017, 0.0] }]
         }
     ]
@@ -74,7 +74,7 @@ let pheno_heavy = capability.invoke("hypermedia.kinetics.step_cartoon_kinetics",
 });
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body",
+    taxon_iri: "https://ns.civics.au/entities/orbital-rocket-body",
     envelope: {
         length_m: [0.01, 41.5],
         width_m: [0.01, 20.0],
@@ -89,9 +89,9 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        { action_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#act_mechanism_actuate", anchor_joint_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_primary_mechanism", capability_iri: "https://qualia.poiesis.org/ontology#MechanismActuation", topic_iri: "https://qualia.poiesis.org/topic/mechanism_actuate", category: "physical" },
-        { action_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#act_service_hatch_inspect", anchor_joint_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_structural_datum", capability_iri: "https://qualia.poiesis.org/ontology#StewardInspection", topic_iri: "https://qualia.poiesis.org/topic/service_hatch_inspect", category: "sensing" },
-        { action_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#act_couple_utility_bus", anchor_joint_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#joint_service_port_or_socket", capability_iri: "https://qualia.poiesis.org/ontology#UtilityPortCouple", topic_iri: "https://qualia.poiesis.org/topic/utility_bus_couple", category: "sensing" }
+        { action_iri: "https://ns.civics.au/entities/orbital-rocket-body#act_mechanism_actuate", anchor_joint_iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_primary_mechanism", capability_iri: "https://ns.civics.au/poiesis/ontology#MechanismActuation", topic_iri: "https://ns.civics.au/topic/mechanism_actuate", category: "physical" },
+        { action_iri: "https://ns.civics.au/entities/orbital-rocket-body#act_service_hatch_inspect", anchor_joint_iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_structural_datum", capability_iri: "https://ns.civics.au/poiesis/ontology#StewardInspection", topic_iri: "https://ns.civics.au/topic/service_hatch_inspect", category: "sensing" },
+        { action_iri: "https://ns.civics.au/entities/orbital-rocket-body#act_couple_utility_bus", anchor_joint_iri: "https://ns.civics.au/entities/orbital-rocket-body#joint_service_port_or_socket", capability_iri: "https://ns.civics.au/poiesis/ontology#UtilityPortCouple", topic_iri: "https://ns.civics.au/topic/utility_bus_couple", category: "sensing" }
     ],
     developmental_keyframes: [
         { age_days: 0.0, stage: 1, crown_scale: 1.0, trunk_scale: 1.0, lai_multiplier: 1.0 },
@@ -101,11 +101,11 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 });
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: base_skin.mesh,
-    geometry_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#gtop",
+    geometry_iri: "https://ns.civics.au/entities/orbital-rocket-body#gtop",
     metric_regime: "Euclidean",
     graphs: [
         {
-            graph_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#spatial_ports_clearances_and_sockets",
+            graph_iri: "https://ns.civics.au/entities/orbital-rocket-body#spatial_ports_clearances_and_sockets",
             role: "SemanticOverlay",
             morphology: "DirectedMultigraph",
             anchors: [
@@ -143,8 +143,8 @@ let motor_fti = capability.invoke("hypermedia.kinetics.interpolate_motor_fti", {
 
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 1800, max_error: 0.0680 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 650, max_error: 0.1632 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://qualia.poiesis.org/entities/orbital-rocket-body#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/orbital-rocket-body#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/entities/orbital-rocket-body#lod2", topology: true, spatial_index: true });
 
 let material_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
     origin_lat_lon: [-35.326, 148.950], base_elevation_m: 0.0, grid_side: 16, record_mode: "strata",

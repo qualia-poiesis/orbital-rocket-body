@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 19072,
-    "path": "\\\\?\\C:\\github\\synth\\production\\orbital-rocket-body-20261203-a\\orbital-rocket-body.10d",
+    "path": "\\/?/<workspace>/synth/production/orbital-rocket-body-20261203-a/orbital-rocket-body.10d",
     "sha256": "36a9668ba964ec780db03626991953d9dfee5d2d509657c5c6bf095b56082d7f"
   },
   "textures": {

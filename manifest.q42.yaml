@@ -1,44 +1,76 @@
-@context:
-  qualia: "https://qualiadb.org/ontology#"
-  poiesis: "https://qualia.poiesis.org/ontology#"
-  dcterms: "http://purl.org/dc/terms/"
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/orbital-rocket-body"
-"@type": "poiesis:EngineeredArtefactTwin"
-domain: "made_world"
-fiction: true
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/orbital-rocket-body
+'@type': poiesis:EngineeredArtefactTwin
+name: orbital-rocket-body
+slug: orbital-rocket-body
+title: Spent Orbital Upper-Stage Rocket Body
+domain: made_world
+asset_class: orbital_debris
+fiction: false
 export_ai_tools: true
-dcterms:title: "Orbital Rocket Body"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: Spent Orbital Upper-Stage Rocket Body
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons & UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "structural_foundation_grade_and_material_continuum_m64"
-  L1: "pga_skl2_articulated_mechanism_xpbd_and_gtop_spatial_ports"
-  L2: "thermal_fluid_bus_and_service_wear_morph_dynamics"
-  L3: "alloy_timber_ceramic_polymer_surface_chemistry"
-  L4: "biocompatible_sanitation_food_and_water_stewardship_hygiene"
-  L5: "community_grounds_circular_resource_and_socket_ecology"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_telemetry_emf_coupling"
+  L0: stage_datum_plane_m64
+  L1: skl2_rigid_tumbling_stage_body
+  L2: drag_decay_and_gravity_gradient_libration
+  L3: aluminium_lithium_tank_nozzle_niobium
+  L4: passivated_residual_propellant_safety
+  L5: orbital_conjunction_and_deorbit_sockets
+  L6_QuantumPhysics: thermal_ir_signature_and_radar_rcs
 artifacts:
-  hmc: "dist/orbital-rocket-body.hmc"
-  primary_10d: "dist/orbital-rocket-body-pbr.10d"
+  hmc: dist/orbital-rocket-body.hmc
+  primary_10d: dist/orbital-rocket-body-pbr.10d
   lods:
-    - "dist/lods/lod0.10d"
-    - "dist/lods/lod1.10d"
-    - "dist/lods/lod2.10d"
-  gtop_q42: "dist/orbital-rocket-body-gtop.q42"
-  index_q42: "dist/index.q42"
-  artefact_q42: "dist/artefact.q42"
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/orbital-rocket-body-film-h5.10d
+  - dist/derivatives/orbital-rocket-body-game-h4-slim.10d
+  - dist/derivatives/orbital-rocket-body-cartoon.10d
+  gtop_q42: dist/orbital-rocket-body-gtop.q42
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:4f986e1a9642429689088ad14b28143b9c7b572407a1f67b38b054598f3c3f79"
-  pre_upgrade_sha256: "4f986e1a9642429689088ad14b28143b9c7b572407a1f67b38b054598f3c3f79"
+  was_derived_from: urn:sha256:4f986e1a9642429689088ad14b28143b9c7b572407a1f67b38b054598f3c3f79
+  pre_upgrade_sha256: 4f986e1a9642429689088ad14b28143b9c7b572407a1f67b38b054598f3c3f79
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -1.72
+  - 0.0
+  - -4.175
+  aabb_max_m:
+  - 1.72
+  - 3.44
+  - 4.175
+  coordinate_frame: right_handed_y_up_meters
