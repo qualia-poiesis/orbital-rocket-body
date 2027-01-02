@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 84224,
-    "path": "\\\\?\\C:\\github\\poiesis\\orbital-rocket-body\\dist\\orbital-rocket-body.10d",
+    "path": "orbital-rocket-body/dist/orbital-rocket-body.10d",
     "sha256": "e2a4b094674b97247ed68e83534c6364c99327150cf2c474ccd4436050e20654"
   },
   "textures": {
     "asset_key": "outputs/orbital-rocket-body.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\orbital-rocket-body\\dist\\orbital-rocket-body.hmc",
+    "hmc_path": "orbital-rocket-body/dist/orbital-rocket-body.hmc",
     "hmc_sha256": "490fac37b3e7183d8e8f2062997acdbf0f159e1e962ece8daa9554e387803412",
     "requested": 0,
     "resident": 0
