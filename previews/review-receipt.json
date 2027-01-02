@@ -19,7 +19,7 @@
       0.0,
       -0.9750000238418579
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 13.636520385742188,
     "screen_space_ao_available": true,
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 432,
     "vertex_count": 230,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 19072,
-    "path": "\\/?/<workspace>/synth/production/orbital-rocket-body-20261203-a/orbital-rocket-body.10d",
-    "sha256": "36a9668ba964ec780db03626991953d9dfee5d2d509657c5c6bf095b56082d7f"
+    "bytes": 84224,
+    "path": "\\\\?\\C:\\github\\poiesis\\orbital-rocket-body\\dist\\orbital-rocket-body.10d",
+    "sha256": "e2a4b094674b97247ed68e83534c6364c99327150cf2c474ccd4436050e20654"
   },
   "textures": {
     "asset_key": "outputs/orbital-rocket-body.10d",
-    "hmc_sha256": "49fda089921e13d43b8c5faad1a52cdd699c527ae4437ca57647dec10e62bfe4",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\orbital-rocket-body\\dist\\orbital-rocket-body.hmc",
+    "hmc_sha256": "490fac37b3e7183d8e8f2062997acdbf0f159e1e962ece8daa9554e387803412",
     "requested": 0,
     "resident": 0
   },
   "views": [
     {
-      "bytes": 254371,
+      "bytes": 692312,
       "camera_distance_applied": 13.636520385742188,
       "camera_distance_requested": 13.636520385742188,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "ee7291677ad3e502ea61237febffe64bfe3f993e05668859686790d1a66581bb",
-      "width": 2048
+      "height": 768,
+      "sha256": "ea80437b19288073c20bb1e73ef897f9f6f0fffc104e4675b130c68d95f62269",
+      "width": 768
     },
     {
-      "bytes": 152035,
+      "bytes": 685671,
       "camera_distance_applied": 13.636520385742188,
       "camera_distance_requested": 13.636520385742188,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "c02daa0d564cc5cde83f8bcf56e74fceccfe739960d9470d4c80d35fabc90e92",
-      "width": 2048
+      "height": 768,
+      "sha256": "9eedc009c02c943407a718d92d47d46eaafcf6958274006825af255d7c392e4e",
+      "width": 768
     },
     {
-      "bytes": 194809,
+      "bytes": 673266,
       "camera_distance_applied": 13.636520385742188,
       "camera_distance_requested": 13.636520385742188,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "20424adc18156ee9ad12b3f7ceea9a1eed9192cb6d535ae6b36a2391960fa4c1",
-      "width": 2048
+      "height": 768,
+      "sha256": "39b0726de46f4c35681ff4d8d981096f1473cfd423447a30698baf3482b8565c",
+      "width": 768
     }
   ]
 }
